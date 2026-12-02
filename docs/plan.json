@@ -113,7 +113,7 @@
    "what": "Prove the code, build every platform it ships on, and lint what was written.",
    "auto": true,
    "input": "none - a push runs it",
-   "count": 180,
+   "count": 259,
    "scheduled": [
     {
      "repo": "app-builder",
@@ -231,17 +231,7 @@
      "crons": [],
      "dispatchable": true,
      "jobs": 1,
-     "steps": 17
-    },
-    {
-     "repo": "INDIA",
-     "file": "build-apps.yml",
-     "name": "Build + deploy",
-     "reusable": false,
-     "crons": [],
-     "dispatchable": true,
-     "jobs": 1,
-     "steps": 0
+     "steps": 23
     },
     {
      "repo": "LARGE_GLOBE",
@@ -264,6 +254,16 @@
      "steps": 0
     },
     {
+     "repo": "MyChrome",
+     "file": "build.yml",
+     "name": "build",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 2,
+     "steps": 15
+    },
+    {
      "repo": "NEO",
      "file": "dev-build.yml",
      "name": "Dev build",
@@ -272,6 +272,16 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 6
+    },
+    {
+     "repo": "NIDHI",
+     "file": "test.yml",
+     "name": "checks",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
     },
     {
      "repo": "Repertorium-Publicum",
@@ -324,6 +334,16 @@
      "steps": 9
     },
     {
+     "repo": "TaskMeet",
+     "file": "ci.yml",
+     "name": "ci",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 3,
+     "steps": 16
+    },
+    {
      "repo": "The_Browser",
      "file": "build-aetheris.yml",
      "name": "Build Aetheris",
@@ -342,6 +362,26 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 4
+    },
+    {
+     "repo": "a2z",
+     "file": "test.yml",
+     "name": "test",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 3,
+     "steps": 19
+    },
+    {
+     "repo": "abhilekh",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 2,
+     "steps": 10
     },
     {
      "repo": "accent-oracle",
@@ -394,6 +434,86 @@
      "steps": 0
     },
     {
+     "repo": "app-argue",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-argue",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-attention",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-attention",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-babel",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-babel",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-belief",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-belief",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-builder",
      "file": "kit-tests.yml",
      "name": "All kit tests",
@@ -414,6 +534,66 @@
      "dispatchable": true,
      "jobs": 2,
      "steps": 10
+    },
+    {
+     "repo": "app-calm-room",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-calm-room",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-carrier",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-carrier",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-claim",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-claim",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
     },
     {
      "repo": "app-clip-loom",
@@ -444,6 +624,66 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 0
+    },
+    {
+     "repo": "app-daily-doodle",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-daily-doodle",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-decay",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-decay",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-doc-diff",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-doc-diff",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
     },
     {
      "repo": "app-encrypted-case-log",
@@ -484,6 +724,66 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 3
+    },
+    {
+     "repo": "app-esoteric",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-esoteric",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-field-kit",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-field-kit",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-hearth",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-hearth",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
     },
     {
      "repo": "app-image-toolkit",
@@ -536,6 +836,186 @@
      "steps": 11
     },
     {
+     "repo": "app-ledger",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-ledger",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-mail-merge",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-mail-merge",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-memory",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-memory",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-memory-palace",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-memory-palace",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-mind-kit",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-mind-kit",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-minutes",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-minutes",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-monitor",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-monitor",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-nearby",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-nearby",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-nest",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-nest",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-opd-register",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -554,6 +1034,46 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 6
+    },
+    {
+     "repo": "app-open-when-bad",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-open-when-bad",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-oracle",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-oracle",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
     },
     {
      "repo": "app-organon-reader",
@@ -576,6 +1096,26 @@
      "steps": 3
     },
     {
+     "repo": "app-palimpsest",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-palimpsest",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-panchang",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -596,6 +1136,46 @@
      "steps": 4
     },
     {
+     "repo": "app-pantry",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-pantry",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-paperwork",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-paperwork",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-poets-studio",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -609,6 +1189,126 @@
      "repo": "app-poets-studio",
      "file": "test.yml",
      "name": "Test",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-quorum",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-quorum",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-rally",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-rally",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-repair",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-repair",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-rota",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-rota",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-semaphore",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-semaphore",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-stethoscope",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-stethoscope",
+     "file": "ci.yml",
+     "name": "tests",
      "reusable": false,
      "crons": [],
      "dispatchable": true,
@@ -636,6 +1336,66 @@
      "steps": 3
     },
     {
+     "repo": "app-study",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-study",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-sundial",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-sundial",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-symbiote",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-symbiote",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-thermals",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -649,6 +1409,26 @@
      "repo": "app-thermals",
      "file": "test.yml",
      "name": "Test",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-voice",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-voice",
+     "file": "ci.yml",
+     "name": "tests",
      "reusable": false,
      "crons": [],
      "dispatchable": true,
@@ -882,8 +1662,8 @@
      "reusable": false,
      "crons": [],
      "dispatchable": true,
-     "jobs": 1,
-     "steps": 0
+     "jobs": 2,
+     "steps": 3
     },
     {
      "repo": "dashboard",
@@ -1680,6 +2460,16 @@
      "steps": 0
     },
     {
+     "repo": "smlz",
+     "file": "test.yml",
+     "name": "Test",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 3,
+     "steps": 26
+    },
+    {
      "repo": "srs-kit",
      "file": "test.yml",
      "name": "Test",
@@ -1959,17 +2749,7 @@
      "crons": [],
      "dispatchable": true,
      "jobs": 1,
-     "steps": 17
-    },
-    {
-     "repo": "INDIA",
-     "file": "build-apps.yml",
-     "name": "Build + deploy",
-     "reusable": false,
-     "crons": [],
-     "dispatchable": true,
-     "jobs": 1,
-     "steps": 0
+     "steps": 23
     },
     {
      "repo": "LARGE_GLOBE",
@@ -1992,6 +2772,16 @@
      "steps": 0
     },
     {
+     "repo": "MyChrome",
+     "file": "build.yml",
+     "name": "build",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 2,
+     "steps": 15
+    },
+    {
      "repo": "NEO",
      "file": "ci.yml",
      "name": "CI",
@@ -1999,7 +2789,7 @@
      "crons": [],
      "dispatchable": false,
      "jobs": 2,
-     "steps": 21
+     "steps": 27
     },
     {
      "repo": "NEO",
@@ -2010,6 +2800,16 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 6
+    },
+    {
+     "repo": "NIDHI",
+     "file": "test.yml",
+     "name": "checks",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
     },
     {
      "repo": "Repertorium-Publicum",
@@ -2062,6 +2862,16 @@
      "steps": 9
     },
     {
+     "repo": "TaskMeet",
+     "file": "ci.yml",
+     "name": "ci",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 3,
+     "steps": 16
+    },
+    {
      "repo": "The_Browser",
      "file": "build-aetheris.yml",
      "name": "Build Aetheris",
@@ -2080,6 +2890,26 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 4
+    },
+    {
+     "repo": "a2z",
+     "file": "test.yml",
+     "name": "test",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 3,
+     "steps": 19
+    },
+    {
+     "repo": "abhilekh",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 2,
+     "steps": 10
     },
     {
      "repo": "accent-oracle",
@@ -2132,6 +2962,86 @@
      "steps": 0
     },
     {
+     "repo": "app-argue",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-argue",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-attention",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-attention",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-babel",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-babel",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-belief",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-belief",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-builder",
      "file": "build.yml",
      "name": "build",
@@ -2164,6 +3074,66 @@
      "steps": 10
     },
     {
+     "repo": "app-calm-room",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-calm-room",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-carrier",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-carrier",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-claim",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-claim",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-clip-loom",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -2192,6 +3162,66 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 0
+    },
+    {
+     "repo": "app-daily-doodle",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-daily-doodle",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-decay",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-decay",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-doc-diff",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-doc-diff",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
     },
     {
      "repo": "app-encrypted-case-log",
@@ -2232,6 +3262,66 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 3
+    },
+    {
+     "repo": "app-esoteric",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-esoteric",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-field-kit",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-field-kit",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-hearth",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-hearth",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
     },
     {
      "repo": "app-image-toolkit",
@@ -2284,6 +3374,186 @@
      "steps": 11
     },
     {
+     "repo": "app-ledger",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-ledger",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-mail-merge",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-mail-merge",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-memory",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-memory",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-memory-palace",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-memory-palace",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-mind-kit",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-mind-kit",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-minutes",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-minutes",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-monitor",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-monitor",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-nearby",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-nearby",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-nest",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-nest",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-opd-register",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -2302,6 +3572,46 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 6
+    },
+    {
+     "repo": "app-open-when-bad",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-open-when-bad",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-oracle",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-oracle",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
     },
     {
      "repo": "app-organon-reader",
@@ -2324,6 +3634,26 @@
      "steps": 3
     },
     {
+     "repo": "app-palimpsest",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-palimpsest",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-panchang",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -2344,6 +3674,46 @@
      "steps": 4
     },
     {
+     "repo": "app-pantry",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-pantry",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-paperwork",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-paperwork",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-poets-studio",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -2357,6 +3727,126 @@
      "repo": "app-poets-studio",
      "file": "test.yml",
      "name": "Test",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-quorum",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-quorum",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-rally",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-rally",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-repair",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-repair",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-rota",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-rota",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-semaphore",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-semaphore",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-stethoscope",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-stethoscope",
+     "file": "ci.yml",
+     "name": "tests",
      "reusable": false,
      "crons": [],
      "dispatchable": true,
@@ -2384,6 +3874,66 @@
      "steps": 3
     },
     {
+     "repo": "app-study",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-study",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-sundial",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-sundial",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-symbiote",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-symbiote",
+     "file": "ci.yml",
+     "name": "tests",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
      "repo": "app-thermals",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -2397,6 +3947,26 @@
      "repo": "app-thermals",
      "file": "test.yml",
      "name": "Test",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "app-voice",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "app-voice",
+     "file": "ci.yml",
+     "name": "tests",
      "reusable": false,
      "crons": [],
      "dispatchable": true,
@@ -2630,8 +4200,8 @@
      "reusable": false,
      "crons": [],
      "dispatchable": true,
-     "jobs": 1,
-     "steps": 0
+     "jobs": 2,
+     "steps": 3
     },
     {
      "repo": "dashboard",
@@ -3468,6 +5038,16 @@
      "steps": 0
     },
     {
+     "repo": "smlz",
+     "file": "test.yml",
+     "name": "Test",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 3,
+     "steps": 26
+    },
+    {
      "repo": "sorex",
      "file": "build.yml",
      "name": "CI",
@@ -3707,7 +5287,7 @@
    "what": "Publish the release, deploy the live demo, capture the screenshot, and give every app a landing page.",
    "auto": true,
    "input": "none - it follows a build",
-   "count": 56,
+   "count": 58,
    "scheduled": [
     {
      "repo": "Matneo",
@@ -3763,11 +5343,11 @@
      "name": "Refresh project hub",
      "reusable": false,
      "crons": [
-      "37 3 * * *"
+      "37 */6 * * *"
      ],
      "dispatchable": true,
      "jobs": 1,
-     "steps": 9
+     "steps": 10
     },
     {
      "repo": "forge",
@@ -3827,7 +5407,7 @@
      ],
      "dispatchable": true,
      "jobs": 2,
-     "steps": 7
+     "steps": 8
     }
    ],
    "dispatchable": [
@@ -3948,6 +5528,26 @@
      "steps": 17
     },
     {
+     "repo": "TaskMeet",
+     "file": "pages.yml",
+     "name": "pages",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 2,
+     "steps": 6
+    },
+    {
+     "repo": "TaskMeet",
+     "file": "release.yml",
+     "name": "release",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 6
+    },
+    {
      "repo": "The_Browser",
      "file": "deploy-demo.yml",
      "name": "Deploy the demo",
@@ -4065,11 +5665,11 @@
      "name": "Refresh project hub",
      "reusable": false,
      "crons": [
-      "37 3 * * *"
+      "37 */6 * * *"
      ],
      "dispatchable": true,
      "jobs": 1,
-     "steps": 9
+     "steps": 10
     },
     {
      "repo": "feather",
@@ -4349,7 +5949,7 @@
      ],
      "dispatchable": true,
      "jobs": 2,
-     "steps": 7
+     "steps": 8
     },
     {
      "repo": "sui",
@@ -4368,8 +5968,8 @@
      "reusable": false,
      "crons": [],
      "dispatchable": true,
-     "jobs": 2,
-     "steps": 19
+     "jobs": 3,
+     "steps": 27
     }
    ],
    "members": [
@@ -4500,6 +6100,26 @@
      "steps": 17
     },
     {
+     "repo": "TaskMeet",
+     "file": "pages.yml",
+     "name": "pages",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 2,
+     "steps": 6
+    },
+    {
+     "repo": "TaskMeet",
+     "file": "release.yml",
+     "name": "release",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 6
+    },
+    {
      "repo": "The_Browser",
      "file": "deploy-demo.yml",
      "name": "Deploy the demo",
@@ -4627,11 +6247,11 @@
      "name": "Refresh project hub",
      "reusable": false,
      "crons": [
-      "37 3 * * *"
+      "37 */6 * * *"
      ],
      "dispatchable": true,
      "jobs": 1,
-     "steps": 9
+     "steps": 10
     },
     {
      "repo": "feather",
@@ -4921,7 +6541,7 @@
      ],
      "dispatchable": true,
      "jobs": 2,
-     "steps": 7
+     "steps": 8
     },
     {
      "repo": "sui",
@@ -4950,8 +6570,8 @@
      "reusable": false,
      "crons": [],
      "dispatchable": true,
-     "jobs": 2,
-     "steps": 19
+     "jobs": 3,
+     "steps": 27
     }
    ],
    "manual": {
@@ -4973,8 +6593,32 @@
    "what": "Find what broke, re-run what is transient, escalate what is not, audit the kits, learn from the record, and back up before any merge.",
    "auto": true,
    "input": "none - it runs on a schedule",
-   "count": 16,
+   "count": 18,
    "scheduled": [
+    {
+     "repo": "INDIA",
+     "file": "sweep.yml",
+     "name": "weekly sweep",
+     "reusable": false,
+     "crons": [
+      "0 3 * * 1"
+     ],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 14
+    },
+    {
+     "repo": "MyChrome",
+     "file": "health.yml",
+     "name": "Feed health",
+     "reusable": false,
+     "crons": [
+      "17 3 * * 1"
+     ],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
+    },
     {
      "repo": "audit",
      "file": "health.yml",
@@ -5121,6 +6765,30 @@
     }
    ],
    "dispatchable": [
+    {
+     "repo": "INDIA",
+     "file": "sweep.yml",
+     "name": "weekly sweep",
+     "reusable": false,
+     "crons": [
+      "0 3 * * 1"
+     ],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 14
+    },
+    {
+     "repo": "MyChrome",
+     "file": "health.yml",
+     "name": "Feed health",
+     "reusable": false,
+     "crons": [
+      "17 3 * * 1"
+     ],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
+    },
     {
      "repo": "audit",
      "file": "health.yml",
@@ -5308,6 +6976,30 @@
    ],
    "members": [
     {
+     "repo": "INDIA",
+     "file": "sweep.yml",
+     "name": "weekly sweep",
+     "reusable": false,
+     "crons": [
+      "0 3 * * 1"
+     ],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 14
+    },
+    {
+     "repo": "MyChrome",
+     "file": "health.yml",
+     "name": "Feed health",
+     "reusable": false,
+     "crons": [
+      "17 3 * * 1"
+     ],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
+    },
+    {
      "repo": "audit",
      "file": "health.yml",
      "name": "Fleet health",
@@ -5493,16 +7185,16 @@
     }
    ],
    "manual": {
-    "repo": "audit",
-    "file": "health.yml",
-    "name": "Fleet health",
+    "repo": "INDIA",
+    "file": "sweep.yml",
+    "name": "weekly sweep",
     "reusable": false,
     "crons": [
-     "51 3 * * *"
+     "0 3 * * 1"
     ],
     "dispatchable": true,
-    "jobs": 2,
-    "steps": 15
+    "jobs": 1,
+    "steps": 14
    }
   }
  ],
@@ -5628,7 +7320,7 @@
    "crons": [],
    "dispatchable": false,
    "jobs": 2,
-   "steps": 16
+   "steps": 21
   },
   {
    "repo": "KILN",
@@ -5653,6 +7345,16 @@
    "dispatchable": false,
    "jobs": 2,
    "steps": 18
+  },
+  {
+   "repo": "MATERIA-MEDICA-BUILDER",
+   "file": "manifest-check.yml",
+   "name": "Provenance",
+   "reusable": false,
+   "crons": [],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 2
   },
   {
    "repo": "Matneo",
@@ -5765,6 +7467,16 @@
    "steps": 7
   },
   {
+   "repo": "NIDHI",
+   "file": "browser.yml",
+   "name": "browser",
+   "reusable": false,
+   "crons": [],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 9
+  },
+  {
    "repo": "Scrap-and-Gun",
    "file": "links.yml",
    "name": "links",
@@ -5805,6 +7517,26 @@
    "steps": 4
   },
   {
+   "repo": "TaskMeet",
+   "file": "desktop.yml",
+   "name": "desktop",
+   "reusable": false,
+   "crons": [],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 5
+  },
+  {
+   "repo": "TaskMeet",
+   "file": "mobile.yml",
+   "name": "mobile",
+   "reusable": false,
+   "crons": [],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 6
+  },
+  {
    "repo": "UniRep",
    "file": "android.yml",
    "name": "Android APK",
@@ -5835,6 +7567,28 @@
    "dispatchable": true,
    "jobs": 2,
    "steps": 4
+  },
+  {
+   "repo": "a2z",
+   "file": "live.yml",
+   "name": "live",
+   "reusable": false,
+   "crons": [
+    "0 3 * * 1"
+   ],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 2
+  },
+  {
+   "repo": "abhilekh",
+   "file": "desktop.yml",
+   "name": "desktop binaries",
+   "reusable": false,
+   "crons": [],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 8
   },
   {
    "repo": "accent-oracle",
@@ -6405,6 +8159,76 @@
    "steps": 13
   },
   {
+   "repo": "smlz",
+   "file": "codeql.yml",
+   "name": "CodeQL",
+   "reusable": false,
+   "crons": [
+    "17 5 * * 3"
+   ],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 3
+  },
+  {
+   "repo": "smlz",
+   "file": "licence.yml",
+   "name": "Licence",
+   "reusable": false,
+   "crons": [],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 3
+  },
+  {
+   "repo": "smlz",
+   "file": "links.yml",
+   "name": "Links",
+   "reusable": false,
+   "crons": [
+    "41 4 * * 1"
+   ],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 5
+  },
+  {
+   "repo": "smlz",
+   "file": "perf.yml",
+   "name": "Performance",
+   "reusable": false,
+   "crons": [
+    "13 7 * * 1"
+   ],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 4
+  },
+  {
+   "repo": "smlz",
+   "file": "ratio.yml",
+   "name": "Ratio",
+   "reusable": false,
+   "crons": [
+    "47 6 * * 1"
+   ],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 3
+  },
+  {
+   "repo": "smlz",
+   "file": "smoke.yml",
+   "name": "Smoke",
+   "reusable": false,
+   "crons": [
+    "23 6 * * *"
+   ],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 2
+  },
+  {
    "repo": "ziptastic",
    "file": "vendor-check.yml",
    "name": "vendor-check",
@@ -6418,10 +8242,10 @@
   }
  ],
  "totals": {
-  "workflows": 255,
-  "unplaced": 77,
-  "scheduled": 26,
-  "dispatchable": 243,
+  "workflows": 338,
+  "unplaced": 89,
+  "scheduled": 28,
+  "dispatchable": 326,
   "inputs_for_the_two_everyday_routes": 1
  }
 }

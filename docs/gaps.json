@@ -3,9 +3,9 @@
  "counts": {
   "dangling": 1,
   "drift": 17,
-  "no-concurrency": 135,
-  "no-permissions": 39,
-  "no-timeout": 182,
+  "no-concurrency": 191,
+  "no-permissions": 81,
+  "no-timeout": 267,
   "no-workflows": 14,
   "orphan": 7,
   "outdated-pin": 0,
@@ -51,6 +51,16 @@
     "name": "check"
    },
    {
+    "repo": "NIDHI",
+    "file": "browser.yml",
+    "name": "browser"
+   },
+   {
+    "repo": "NIDHI",
+    "file": "test.yml",
+    "name": "checks"
+   },
+   {
     "repo": "Sorta",
     "file": "bench.yml",
     "name": "Extraction benchmark"
@@ -61,14 +71,149 @@
     "name": "CI"
    },
    {
+    "repo": "a2z",
+    "file": "live.yml",
+    "name": "live"
+   },
+   {
+    "repo": "a2z",
+    "file": "test.yml",
+    "name": "test"
+   },
+   {
+    "repo": "abhilekh",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "ai-bridge",
     "file": "ci.yml",
     "name": "CI"
    },
    {
+    "repo": "app-argue",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-attention",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-babel",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-belief",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-calm-room",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-carrier",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-claim",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-daily-doodle",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-decay",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-doc-diff",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-endpoints",
     "file": "test.yml",
     "name": "Test"
+   },
+   {
+    "repo": "app-esoteric",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-field-kit",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-hearth",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-ledger",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-mail-merge",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-memory",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-memory-palace",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-mind-kit",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-minutes",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-monitor",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-nearby",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-nest",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-open-when-bad",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-oracle",
+    "file": "ci.yml",
+    "name": "tests"
    },
    {
     "repo": "app-organon-reader",
@@ -81,9 +226,74 @@
     "name": "Test"
    },
    {
+    "repo": "app-palimpsest",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-pantry",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-paperwork",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-quorum",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-rally",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-repair",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-rota",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-semaphore",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-stethoscope",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-story-engine",
     "file": "test.yml",
     "name": "Test"
+   },
+   {
+    "repo": "app-study",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-sundial",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-symbiote",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-voice",
+    "file": "ci.yml",
+    "name": "tests"
    },
    {
     "repo": "compfactory",
@@ -279,11 +489,6 @@
    },
    {
     "repo": "INDIA",
-    "file": "build-apps.yml",
-    "name": "Build + deploy"
-   },
-   {
-    "repo": "INDIA",
     "file": "site.yml",
     "name": "site"
    },
@@ -306,6 +511,16 @@
     "repo": "MATERIA-MEDICA-BUILDER",
     "file": "build-apps.yml",
     "name": "Build + deploy"
+   },
+   {
+    "repo": "MATERIA-MEDICA-BUILDER",
+    "file": "manifest-check.yml",
+    "name": "Provenance"
+   },
+   {
+    "repo": "MyChrome",
+    "file": "health.yml",
+    "name": "Feed health"
    },
    {
     "repo": "NEO",
@@ -363,6 +578,11 @@
     "name": "Security"
    },
    {
+    "repo": "NIDHI",
+    "file": "test.yml",
+    "name": "checks"
+   },
+   {
     "repo": "Repertorium-Publicum",
     "file": "build-apps.yml",
     "name": "Build + deploy"
@@ -391,6 +611,31 @@
     "repo": "TOOLWORKS",
     "file": "check.yml",
     "name": "check"
+   },
+   {
+    "repo": "TaskMeet",
+    "file": "ci.yml",
+    "name": "ci"
+   },
+   {
+    "repo": "TaskMeet",
+    "file": "desktop.yml",
+    "name": "desktop"
+   },
+   {
+    "repo": "TaskMeet",
+    "file": "mobile.yml",
+    "name": "mobile"
+   },
+   {
+    "repo": "TaskMeet",
+    "file": "pages.yml",
+    "name": "pages"
+   },
+   {
+    "repo": "TaskMeet",
+    "file": "release.yml",
+    "name": "release"
    },
    {
     "repo": "The_Browser",
@@ -423,6 +668,26 @@
     "name": "Pages"
    },
    {
+    "repo": "a2z",
+    "file": "live.yml",
+    "name": "live"
+   },
+   {
+    "repo": "a2z",
+    "file": "test.yml",
+    "name": "test"
+   },
+   {
+    "repo": "abhilekh",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "abhilekh",
+    "file": "desktop.yml",
+    "name": "desktop binaries"
+   },
+   {
     "repo": "accent-oracle",
     "file": "presentation.yml",
     "name": "presentation"
@@ -453,6 +718,76 @@
     "name": "Build + deploy"
    },
    {
+    "repo": "app-argue",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-argue",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-attention",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-attention",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-babel",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-babel",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-belief",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-belief",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-calm-room",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-calm-room",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-carrier",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-carrier",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-claim",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-claim",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-clip-loom",
     "file": "build-apps.yml",
     "name": "Build + deploy"
@@ -461,6 +796,36 @@
     "repo": "app-companion-forge",
     "file": "build-apps.yml",
     "name": "Build + deploy"
+   },
+   {
+    "repo": "app-daily-doodle",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-daily-doodle",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-decay",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-decay",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-doc-diff",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-doc-diff",
+    "file": "ci.yml",
+    "name": "tests"
    },
    {
     "repo": "app-encrypted-case-log",
@@ -483,6 +848,36 @@
     "name": "Test"
    },
    {
+    "repo": "app-esoteric",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-esoteric",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-field-kit",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-field-kit",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-hearth",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-hearth",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-jacquard",
     "file": "build-apps.yml",
     "name": "Build + deploy"
@@ -503,6 +898,116 @@
     "name": "Test"
    },
    {
+    "repo": "app-ledger",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-ledger",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-mail-merge",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-mail-merge",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-memory",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-memory",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-memory-palace",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-memory-palace",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-mind-kit",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-mind-kit",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-minutes",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-minutes",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-monitor",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-monitor",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-nearby",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-nearby",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-nest",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-nest",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-open-when-bad",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-open-when-bad",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-oracle",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-oracle",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-organon-reader",
     "file": "build-apps.yml",
     "name": "Build portable EXE + Android APK"
@@ -513,9 +1018,39 @@
     "name": "Test"
    },
    {
+    "repo": "app-palimpsest",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-palimpsest",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-panchang",
     "file": "build-apps.yml",
     "name": "Build + deploy"
+   },
+   {
+    "repo": "app-pantry",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-pantry",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-paperwork",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-paperwork",
+    "file": "ci.yml",
+    "name": "tests"
    },
    {
     "repo": "app-poets-studio",
@@ -523,6 +1058,66 @@
     "name": "Build + deploy"
    },
    {
+    "repo": "app-quorum",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-quorum",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-rally",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-rally",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-repair",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-repair",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-rota",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-rota",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-semaphore",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-semaphore",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-stethoscope",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-stethoscope",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-story-engine",
     "file": "build-apps.yml",
     "name": "Build + deploy"
@@ -533,6 +1128,36 @@
     "name": "Test"
    },
    {
+    "repo": "app-study",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-study",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-sundial",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-sundial",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-symbiote",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-symbiote",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-thermals",
     "file": "build-apps.yml",
     "name": "Build + deploy"
@@ -541,6 +1166,16 @@
     "repo": "app-thermals",
     "file": "test.yml",
     "name": "Test"
+   },
+   {
+    "repo": "app-voice",
+    "file": "build-apps.yml",
+    "name": "Build + deploy"
+   },
+   {
+    "repo": "app-voice",
+    "file": "ci.yml",
+    "name": "tests"
    },
    {
     "repo": "app-weft-puzzles",
@@ -1165,6 +1800,11 @@
     "name": "site"
    },
    {
+    "repo": "INDIA",
+    "file": "sweep.yml",
+    "name": "weekly sweep"
+   },
+   {
     "repo": "KILN",
     "file": "kiln.yml",
     "name": "kiln"
@@ -1173,6 +1813,16 @@
     "repo": "LARGE_GLOBE",
     "file": "check.yml",
     "name": "check"
+   },
+   {
+    "repo": "MATERIA-MEDICA-BUILDER",
+    "file": "manifest-check.yml",
+    "name": "Provenance"
+   },
+   {
+    "repo": "MyChrome",
+    "file": "health.yml",
+    "name": "Feed health"
    },
    {
     "repo": "NEO",
@@ -1230,6 +1880,16 @@
     "name": "Security"
    },
    {
+    "repo": "NIDHI",
+    "file": "browser.yml",
+    "name": "browser"
+   },
+   {
+    "repo": "NIDHI",
+    "file": "test.yml",
+    "name": "checks"
+   },
+   {
     "repo": "Sorta",
     "file": "bench.yml",
     "name": "Extraction benchmark"
@@ -1248,6 +1908,26 @@
     "repo": "TOOLWORKS",
     "file": "check.yml",
     "name": "check"
+   },
+   {
+    "repo": "TaskMeet",
+    "file": "ci.yml",
+    "name": "ci"
+   },
+   {
+    "repo": "TaskMeet",
+    "file": "desktop.yml",
+    "name": "desktop"
+   },
+   {
+    "repo": "TaskMeet",
+    "file": "mobile.yml",
+    "name": "mobile"
+   },
+   {
+    "repo": "TaskMeet",
+    "file": "release.yml",
+    "name": "release"
    },
    {
     "repo": "The_Browser",
@@ -1270,6 +1950,26 @@
     "name": "Links"
    },
    {
+    "repo": "a2z",
+    "file": "live.yml",
+    "name": "live"
+   },
+   {
+    "repo": "a2z",
+    "file": "test.yml",
+    "name": "test"
+   },
+   {
+    "repo": "abhilekh",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "abhilekh",
+    "file": "desktop.yml",
+    "name": "desktop binaries"
+   },
+   {
     "repo": "accent-oracle",
     "file": "presentation.yml",
     "name": "presentation"
@@ -1285,9 +1985,59 @@
     "name": "CI"
    },
    {
+    "repo": "app-argue",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-attention",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-babel",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-belief",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-calm-room",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-carrier",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-claim",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-clip-loom",
     "file": "test.yml",
     "name": "Test"
+   },
+   {
+    "repo": "app-daily-doodle",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-decay",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-doc-diff",
+    "file": "ci.yml",
+    "name": "tests"
    },
    {
     "repo": "app-encrypted-case-log",
@@ -1298,6 +2048,21 @@
     "repo": "app-endpoints",
     "file": "test.yml",
     "name": "Test"
+   },
+   {
+    "repo": "app-esoteric",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-field-kit",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-hearth",
+    "file": "ci.yml",
+    "name": "tests"
    },
    {
     "repo": "app-image-toolkit",
@@ -1325,9 +2090,64 @@
     "name": "Test"
    },
    {
+    "repo": "app-ledger",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-mail-merge",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-memory",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-memory-palace",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-mind-kit",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-minutes",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-monitor",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-nearby",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-nest",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-opd-register",
     "file": "test.yml",
     "name": "Tests"
+   },
+   {
+    "repo": "app-open-when-bad",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-oracle",
+    "file": "ci.yml",
+    "name": "tests"
    },
    {
     "repo": "app-organon-reader",
@@ -1340,9 +2160,54 @@
     "name": "Test"
    },
    {
+    "repo": "app-palimpsest",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-pantry",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-paperwork",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-poets-studio",
     "file": "test.yml",
     "name": "Test"
+   },
+   {
+    "repo": "app-quorum",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-rally",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-repair",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-rota",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-semaphore",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-stethoscope",
+    "file": "ci.yml",
+    "name": "tests"
    },
    {
     "repo": "app-story-engine",
@@ -1350,9 +2215,29 @@
     "name": "Test"
    },
    {
+    "repo": "app-study",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-sundial",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
+    "repo": "app-symbiote",
+    "file": "ci.yml",
+    "name": "tests"
+   },
+   {
     "repo": "app-thermals",
     "file": "test.yml",
     "name": "Test"
+   },
+   {
+    "repo": "app-voice",
+    "file": "ci.yml",
+    "name": "tests"
    },
    {
     "repo": "app-weft-puzzles",
@@ -1745,6 +2630,36 @@
     "name": "Desktop"
    },
    {
+    "repo": "smlz",
+    "file": "codeql.yml",
+    "name": "CodeQL"
+   },
+   {
+    "repo": "smlz",
+    "file": "licence.yml",
+    "name": "Licence"
+   },
+   {
+    "repo": "smlz",
+    "file": "links.yml",
+    "name": "Links"
+   },
+   {
+    "repo": "smlz",
+    "file": "perf.yml",
+    "name": "Performance"
+   },
+   {
+    "repo": "smlz",
+    "file": "ratio.yml",
+    "name": "Ratio"
+   },
+   {
+    "repo": "smlz",
+    "file": "smoke.yml",
+    "name": "Smoke"
+   },
+   {
     "repo": "sorex",
     "file": "build.yml",
     "name": "CI"
@@ -1993,28 +2908,45 @@
   "drift": [
    {
     "name": "Build + deploy",
-    "copies": 53,
-    "repos": 53,
-    "distinct_sizes": 44,
+    "copies": 89,
+    "repos": 89,
+    "distinct_sizes": 59,
     "spread_bytes": 6934,
-    "distinct_shapes": 7,
+    "distinct_shapes": 8,
     "drifted": true,
     "example": [
      "BLINKTRANSFER",
      "Hellgate",
-     "INDIA",
      "LARGE_GLOBE",
      "MATERIA-MEDICA-BUILDER",
-     "Repertorium-Publicum"
+     "Repertorium-Publicum",
+     "aethelgard-games"
+    ]
+   },
+   {
+    "name": "tests",
+    "copies": 44,
+    "repos": 44,
+    "distinct_sizes": 11,
+    "spread_bytes": 3868,
+    "distinct_shapes": 11,
+    "drifted": true,
+    "example": [
+     "Hellgate",
+     "abhilekh",
+     "accent-oracle",
+     "app-argue",
+     "app-attention",
+     "app-babel"
     ]
    },
    {
     "name": "Test",
-    "copies": 42,
-    "repos": 42,
-    "distinct_sizes": 29,
+    "copies": 43,
+    "repos": 43,
+    "distinct_sizes": 30,
     "spread_bytes": 5139,
-    "distinct_shapes": 31,
+    "distinct_shapes": 32,
     "drifted": true,
     "example": [
      "app-clip-loom",
@@ -2030,7 +2962,7 @@
     "copies": 18,
     "repos": 18,
     "distinct_sizes": 16,
-    "spread_bytes": 18608,
+    "spread_bytes": 18801,
     "distinct_shapes": 16,
     "drifted": true,
     "example": [
@@ -2044,19 +2976,19 @@
    },
    {
     "name": "test",
-    "copies": 12,
-    "repos": 12,
-    "distinct_sizes": 11,
+    "copies": 13,
+    "repos": 13,
+    "distinct_sizes": 12,
     "spread_bytes": 5414,
-    "distinct_shapes": 11,
+    "distinct_shapes": 12,
     "drifted": true,
     "example": [
      "Repertorium-Publicum",
      "SmartNotes",
+     "a2z",
      "app-encrypted-case-log",
      "art-kit",
-     "audio-kit",
-     "dashboard"
+     "audio-kit"
     ]
    },
    {
@@ -2064,7 +2996,7 @@
     "copies": 10,
     "repos": 10,
     "distinct_sizes": 9,
-    "spread_bytes": 8477,
+    "spread_bytes": 9170,
     "distinct_shapes": 9,
     "drifted": true,
     "example": [
@@ -2078,36 +3010,36 @@
    },
    {
     "name": "release",
-    "copies": 8,
-    "repos": 8,
-    "distinct_sizes": 8,
-    "spread_bytes": 8733,
-    "distinct_shapes": 8,
+    "copies": 9,
+    "repos": 9,
+    "distinct_sizes": 9,
+    "spread_bytes": 14420,
+    "distinct_shapes": 9,
     "drifted": true,
     "example": [
      "DayDoc",
      "HMS",
+     "TaskMeet",
      "forge",
      "kitbox",
-     "kosh",
-     "lumen"
+     "kosh"
     ]
    },
    {
     "name": "ci",
-    "copies": 8,
-    "repos": 8,
-    "distinct_sizes": 8,
+    "copies": 9,
+    "repos": 9,
+    "distinct_sizes": 9,
     "spread_bytes": 7444,
-    "distinct_shapes": 8,
+    "distinct_shapes": 9,
     "drifted": true,
     "example": [
      "DayDoc",
+     "TaskMeet",
      "faztest-fast-file-forge",
      "heavenzip",
      "kosh",
-     "lm-kit",
-     "pico"
+     "lm-kit"
     ]
    },
    {
@@ -2145,31 +3077,15 @@
     ]
    },
    {
-    "name": "tests",
-    "copies": 6,
-    "repos": 6,
-    "distinct_sizes": 6,
-    "spread_bytes": 3142,
-    "distinct_shapes": 6,
-    "drifted": true,
-    "example": [
-     "Hellgate",
-     "accent-oracle",
-     "app-builder",
-     "compfactory",
-     "musicgen",
-     "neon-engine"
-    ]
-   },
-   {
     "name": "build",
-    "copies": 4,
-    "repos": 4,
-    "distinct_sizes": 4,
-    "spread_bytes": 43464,
-    "distinct_shapes": 4,
+    "copies": 5,
+    "repos": 5,
+    "distinct_sizes": 5,
+    "spread_bytes": 43769,
+    "distinct_shapes": 5,
     "drifted": true,
     "example": [
+     "MyChrome",
      "app-builder",
      "forge",
      "idle-city-ages-of-growth",
@@ -2178,14 +3094,15 @@
    },
    {
     "name": "pages",
-    "copies": 4,
-    "repos": 4,
-    "distinct_sizes": 4,
-    "spread_bytes": 1143,
-    "distinct_shapes": 4,
+    "copies": 5,
+    "repos": 5,
+    "distinct_sizes": 5,
+    "spread_bytes": 1395,
+    "distinct_shapes": 5,
     "drifted": true,
     "example": [
      "Hellgate",
+     "TaskMeet",
      "app-builder",
      "forge",
      "musicgen"
