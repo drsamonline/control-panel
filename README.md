@@ -1,7 +1,12 @@
 # control-panel
 
-[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32)](LICENSE)
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="control-panel — Every workflow in every repo: what runs, when, what calls what, and what is connected to nothing." width="100%">
+</p>
+<!-- visual:end -->
 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-2e7d32)](LICENSE)
 
 ![Screenshot](docs/shot.png)
 **Every workflow in every repository — what runs, when, what calls what, and what is connected to nothing.**
