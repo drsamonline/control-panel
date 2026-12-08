@@ -113,7 +113,7 @@
    "what": "Prove the code, build every platform it ships on, and lint what was written.",
    "auto": true,
    "input": "none - a push runs it",
-   "count": 259,
+   "count": 275,
    "scheduled": [
     {
      "repo": "app-builder",
@@ -149,10 +149,20 @@
      ],
      "dispatchable": true,
      "jobs": 4,
-     "steps": 24
+     "steps": 25
     }
    ],
    "dispatchable": [
+    {
+     "repo": "APEX",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
     {
      "repo": "All4ONE",
      "file": "build-windows.yml",
@@ -234,6 +244,16 @@
      "steps": 23
     },
     {
+     "repo": "INDIA",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
      "repo": "LARGE_GLOBE",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -275,8 +295,38 @@
     },
     {
      "repo": "NIDHI",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "NIDHI",
      "file": "test.yml",
      "name": "checks",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
+    },
+    {
+     "repo": "Nived",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "Nived",
+     "file": "ci.yml",
+     "name": "CI",
      "reusable": false,
      "crons": [],
      "dispatchable": true,
@@ -304,14 +354,24 @@
      "steps": 4
     },
     {
+     "repo": "Samhati",
+     "file": "ci.yml",
+     "name": "ci",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 3,
+     "steps": 16
+    },
+    {
      "repo": "SmartNotes",
      "file": "test.yml",
      "name": "test",
      "reusable": false,
      "crons": [],
      "dispatchable": true,
-     "jobs": 1,
-     "steps": 4
+     "jobs": 2,
+     "steps": 9
     },
     {
      "repo": "Sorta",
@@ -360,8 +420,38 @@
      "reusable": false,
      "crons": [],
      "dispatchable": true,
+     "jobs": 2,
+     "steps": 6
+    },
+    {
+     "repo": "Veldra",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
      "jobs": 1,
-     "steps": 4
+     "steps": 0
+    },
+    {
+     "repo": "Veldra",
+     "file": "test.yml",
+     "name": "test",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "a2z",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
     },
     {
      "repo": "a2z",
@@ -1433,7 +1523,7 @@
      "crons": [],
      "dispatchable": true,
      "jobs": 1,
-     "steps": 5
+     "steps": 6
     },
     {
      "repo": "app-weft-puzzles",
@@ -1676,6 +1766,26 @@
      "steps": 4
     },
     {
+     "repo": "eldervale",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "eldervale",
+     "file": "ci.yml",
+     "name": "ci",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 10
+    },
+    {
      "repo": "eon-commando",
      "file": "build-apps.yml",
      "name": "Build apps",
@@ -1747,7 +1857,7 @@
      ],
      "dispatchable": true,
      "jobs": 4,
-     "steps": 24
+     "steps": 25
     },
     {
      "repo": "forge",
@@ -2461,6 +2571,16 @@
     },
     {
      "repo": "smlz",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "smlz",
      "file": "test.yml",
      "name": "Test",
      "reusable": false,
@@ -2518,6 +2638,26 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 4
+    },
+    {
+     "repo": "trestle",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "trestle",
+     "file": "ci.yml",
+     "name": "CI",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 17
     },
     {
      "repo": "ui-kit",
@@ -2672,6 +2812,26 @@
    ],
    "members": [
     {
+     "repo": "APEX",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "APEX",
+     "file": "ci.yml",
+     "name": "ci",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": false,
+     "jobs": 1,
+     "steps": 7
+    },
+    {
      "repo": "All4ONE",
      "file": "build-windows.yml",
      "name": "Build Windows binary",
@@ -2732,6 +2892,16 @@
      "steps": 27
     },
     {
+     "repo": "GENTOOL",
+     "file": "ci.yml",
+     "name": "gentool CI",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": false,
+     "jobs": 5,
+     "steps": 24
+    },
+    {
      "repo": "Hellgate",
      "file": "build-apps.yml",
      "name": "Build + deploy",
@@ -2750,6 +2920,16 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 23
+    },
+    {
+     "repo": "INDIA",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
     },
     {
      "repo": "LARGE_GLOBE",
@@ -2803,8 +2983,38 @@
     },
     {
      "repo": "NIDHI",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "NIDHI",
      "file": "test.yml",
      "name": "checks",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
+    },
+    {
+     "repo": "Nived",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "Nived",
+     "file": "ci.yml",
+     "name": "CI",
      "reusable": false,
      "crons": [],
      "dispatchable": true,
@@ -2832,14 +3042,24 @@
      "steps": 4
     },
     {
+     "repo": "Samhati",
+     "file": "ci.yml",
+     "name": "ci",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 3,
+     "steps": 16
+    },
+    {
      "repo": "SmartNotes",
      "file": "test.yml",
      "name": "test",
      "reusable": false,
      "crons": [],
      "dispatchable": true,
-     "jobs": 1,
-     "steps": 4
+     "jobs": 2,
+     "steps": 9
     },
     {
      "repo": "Sorta",
@@ -2888,8 +3108,38 @@
      "reusable": false,
      "crons": [],
      "dispatchable": true,
+     "jobs": 2,
+     "steps": 6
+    },
+    {
+     "repo": "Veldra",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
      "jobs": 1,
-     "steps": 4
+     "steps": 0
+    },
+    {
+     "repo": "Veldra",
+     "file": "test.yml",
+     "name": "test",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "a2z",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
     },
     {
      "repo": "a2z",
@@ -3971,7 +4221,7 @@
      "crons": [],
      "dispatchable": true,
      "jobs": 1,
-     "steps": 5
+     "steps": 6
     },
     {
      "repo": "app-weft-puzzles",
@@ -4214,6 +4464,26 @@
      "steps": 4
     },
     {
+     "repo": "eldervale",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "eldervale",
+     "file": "ci.yml",
+     "name": "ci",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 10
+    },
+    {
      "repo": "eon-commando",
      "file": "build-apps.yml",
      "name": "Build apps",
@@ -4285,7 +4555,7 @@
      ],
      "dispatchable": true,
      "jobs": 4,
-     "steps": 24
+     "steps": 25
     },
     {
      "repo": "forge",
@@ -5039,6 +5309,16 @@
     },
     {
      "repo": "smlz",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "smlz",
      "file": "test.yml",
      "name": "Test",
      "reusable": false,
@@ -5116,6 +5396,26 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 4
+    },
+    {
+     "repo": "trestle",
+     "file": "build-apps.yml",
+     "name": "Build + deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 0
+    },
+    {
+     "repo": "trestle",
+     "file": "ci.yml",
+     "name": "CI",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 17
     },
     {
      "repo": "ui-kit",
@@ -5269,14 +5569,14 @@
     }
    ],
    "manual": {
-    "repo": "All4ONE",
-    "file": "build-windows.yml",
-    "name": "Build Windows binary",
+    "repo": "APEX",
+    "file": "build-apps.yml",
+    "name": "Build + deploy",
     "reusable": false,
     "crons": [],
     "dispatchable": true,
     "jobs": 1,
-    "steps": 10
+    "steps": 0
    }
   },
   {
@@ -5287,7 +5587,7 @@
    "what": "Publish the release, deploy the live demo, capture the screenshot, and give every app a landing page.",
    "auto": true,
    "input": "none - it follows a build",
-   "count": 58,
+   "count": 65,
    "scheduled": [
     {
      "repo": "Matneo",
@@ -5324,6 +5624,18 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 4
+    },
+    {
+     "repo": "Nived",
+     "file": "data.yml",
+     "name": "Market data snapshot",
+     "reusable": false,
+     "crons": [
+      "*/30 * * * *"
+     ],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
     },
     {
      "repo": "dashboard",
@@ -5412,6 +5724,16 @@
    ],
    "dispatchable": [
     {
+     "repo": "APEX",
+     "file": "deploy.yml",
+     "name": "deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 2,
+     "steps": 21
+    },
+    {
      "repo": "All4ONE",
      "file": "pages.yml",
      "name": "Publish landing page",
@@ -5440,6 +5762,26 @@
      "dispatchable": true,
      "jobs": 1,
      "steps": 0
+    },
+    {
+     "repo": "GENTOOL",
+     "file": "pages.yml",
+     "name": "pages",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 4
+    },
+    {
+     "repo": "GENTOOL",
+     "file": "release.yml",
+     "name": "gentool release",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 15
     },
     {
      "repo": "HMS",
@@ -5516,6 +5858,28 @@
      "dispatchable": true,
      "jobs": 4,
      "steps": 19
+    },
+    {
+     "repo": "Nived",
+     "file": "data.yml",
+     "name": "Market data snapshot",
+     "reusable": false,
+     "crons": [
+      "*/30 * * * *"
+     ],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "Samhati",
+     "file": "publish.yml",
+     "name": "publish",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 3,
+     "steps": 16
     },
     {
      "repo": "Sorta",
@@ -5962,6 +6326,26 @@
      "steps": 14
     },
     {
+     "repo": "trestle",
+     "file": "pages.yml",
+     "name": "Pages",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
+    },
+    {
+     "repo": "trestle",
+     "file": "release.yml",
+     "name": "Release",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
+    },
+    {
      "repo": "ziptastic",
      "file": "release.yml",
      "name": "release",
@@ -5973,6 +6357,16 @@
     }
    ],
    "members": [
+    {
+     "repo": "APEX",
+     "file": "deploy.yml",
+     "name": "deploy",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 2,
+     "steps": 21
+    },
     {
      "repo": "All4ONE",
      "file": "pages.yml",
@@ -6012,6 +6406,26 @@
      "dispatchable": false,
      "jobs": 2,
      "steps": 12
+    },
+    {
+     "repo": "GENTOOL",
+     "file": "pages.yml",
+     "name": "pages",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 4
+    },
+    {
+     "repo": "GENTOOL",
+     "file": "release.yml",
+     "name": "gentool release",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 15
     },
     {
      "repo": "HMS",
@@ -6088,6 +6502,28 @@
      "dispatchable": true,
      "jobs": 4,
      "steps": 19
+    },
+    {
+     "repo": "Nived",
+     "file": "data.yml",
+     "name": "Market data snapshot",
+     "reusable": false,
+     "crons": [
+      "*/30 * * * *"
+     ],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 5
+    },
+    {
+     "repo": "Samhati",
+     "file": "publish.yml",
+     "name": "publish",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 3,
+     "steps": 16
     },
     {
      "repo": "Sorta",
@@ -6564,6 +7000,26 @@
      "steps": 8
     },
     {
+     "repo": "trestle",
+     "file": "pages.yml",
+     "name": "Pages",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
+    },
+    {
+     "repo": "trestle",
+     "file": "release.yml",
+     "name": "Release",
+     "reusable": false,
+     "crons": [],
+     "dispatchable": true,
+     "jobs": 1,
+     "steps": 7
+    },
+    {
      "repo": "ziptastic",
      "file": "release.yml",
      "name": "release",
@@ -6575,14 +7031,14 @@
     }
    ],
    "manual": {
-    "repo": "All4ONE",
-    "file": "pages.yml",
-    "name": "Publish landing page",
+    "repo": "APEX",
+    "file": "deploy.yml",
+    "name": "deploy",
     "reusable": false,
     "crons": [],
     "dispatchable": true,
     "jobs": 2,
-    "steps": 6
+    "steps": 21
    }
   },
   {
@@ -7303,6 +7759,18 @@
    "steps": 12
   },
   {
+   "repo": "GENTOOL",
+   "file": "fuzz.yml",
+   "name": "fuzz",
+   "reusable": false,
+   "crons": [
+    "17 3 * * *"
+   ],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 5
+  },
+  {
    "repo": "HCS",
    "file": "vendor-check.yml",
    "name": "vendor-check",
@@ -7764,6 +8232,18 @@
   },
   {
    "repo": "drsamonline",
+   "file": "snake.yml",
+   "name": "Snake",
+   "reusable": false,
+   "crons": [
+    "23 4 * * *"
+   ],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 2
+  },
+  {
+   "repo": "drsamonline",
    "file": "update-profile.yml",
    "name": "Update profile README",
    "reusable": false,
@@ -7885,6 +8365,18 @@
    "dispatchable": true,
    "jobs": 1,
    "steps": 5
+  },
+  {
+   "repo": "forge",
+   "file": "readme-visuals.yml",
+   "name": "Readme visuals",
+   "reusable": false,
+   "crons": [
+    "37 4 * * *"
+   ],
+   "dispatchable": true,
+   "jobs": 1,
+   "steps": 3
   },
   {
    "repo": "forge",
@@ -8242,10 +8734,10 @@
   }
  ],
  "totals": {
-  "workflows": 338,
-  "unplaced": 89,
-  "scheduled": 28,
-  "dispatchable": 326,
+  "workflows": 361,
+  "unplaced": 92,
+  "scheduled": 29,
+  "dispatchable": 347,
   "inputs_for_the_two_everyday_routes": 1
  }
 }

@@ -3,34 +3,34 @@
   "locked": false,
   "files": {
     "docs/inventory.json": {
-      "sha": "11c946171aaf3a40b256cf4f8af1d7006686d82c",
-      "producer": "scan.yml@8db4fde",
+      "sha": "3a9070d998082886c2b07119405b9b7b49f2588a",
+      "producer": "scan.yml@11235eb",
       "class": "generated",
-      "at": "2026-12-02T06:10:46Z"
+      "at": "2026-12-08T20:53:25Z"
     },
     "docs/plan.json": {
-      "sha": "60158a340d23e1b2cef35f36e39ae855e0f911d3",
-      "producer": "scan.yml@8db4fde",
+      "sha": "a5ba53886341cda8864ba59f698ea484562dfc5a",
+      "producer": "scan.yml@11235eb",
       "class": "generated",
-      "at": "2026-12-02T06:10:46Z"
+      "at": "2026-12-08T20:53:25Z"
     },
     "docs/gaps.json": {
-      "sha": "9a3c025481d62bd53939d2cb2da9bf1dc6b6fdf9",
-      "producer": "scan.yml@8db4fde",
+      "sha": "7994538f10da8177485399eb678266ae120a4190",
+      "producer": "scan.yml@11235eb",
       "class": "generated",
-      "at": "2026-12-02T06:10:46Z"
+      "at": "2026-12-08T20:53:25Z"
     },
     "docs/interactions.json": {
-      "sha": "bd06eb6d04c147aef82d245cf765765bc9dcee66",
-      "producer": "scan.yml@8db4fde",
+      "sha": "240b176231f280f88b65ef11c2aa0e24106ebe2b",
+      "producer": "scan.yml@11235eb",
       "class": "generated",
-      "at": "2026-12-02T06:10:46Z"
+      "at": "2026-12-08T20:53:25Z"
     },
     "docs/routes.json": {
       "sha": "25768054d91a8c3161e696ef21cec34e94914cf4",
-      "producer": "scan.yml@8db4fde",
+      "producer": "scan.yml@11235eb",
       "class": "generated",
-      "at": "2026-12-02T06:10:46Z"
+      "at": "2026-12-08T20:53:25Z"
     },
     "docs/index.html": {
       "sha": "3c67e7a3f14de2e551c6688161448d793dfee51d",
@@ -45,5 +45,5 @@
       "at": "2026-11-10T13:41:48Z"
     }
   },
-  "updated": "2026-12-02T06:10:46Z"
+  "updated": "2026-12-08T20:53:25Z"
 }
